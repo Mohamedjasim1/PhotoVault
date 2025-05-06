@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8">
+    <title>Home</title>
+    <style>
+      *{
+        background: #f1f1f1;
+      margin:5px;}
+      .nav{
+      display:flex;
+      justify-content:space-between;
+      }
+      button{
+      height:35px;
+      width:100px;
+      border-radius:5px;
+      border:none;
+      background-color:#87CEEB;
+      color:white;
+      }
+
+    </style>
+</head>
+<body>
+
+<div class="nav">
+  <h1>Photo Vault</h1>
+  <div class="nav-items">
+    <a th:href="@{/login}"><button>Log-in</button></a>
+    <a th:href="@{/register}"><button>Register</button></a>
+
+  </div>
+</div>
+<div class="main">
+
+</div>
+
+</body>
+</html>

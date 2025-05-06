@@ -1,0 +1,150 @@
+.Container{
+
+}
+
+
+    html, body {
+        height: 100%;
+        margin: 0;
+
+        overflow: hidden; /* Prevent scrolling */
+    }
+      .nav{
+      display:flex;
+      justify-content:space-between;
+}
+
+      .nav-items{
+
+      margin:30px;
+
+
+      }
+
+      .nav-items a{
+      margin:20px;
+      }
+
+  .btn{
+       height:35px;
+       width:100px;
+       border-radius:5px;
+       border:none;
+       background-color:#007bff;
+
+       color:white;
+       }
+
+ .boxes {
+   column-count: 4;
+   column-gap: 10px;
+ }
+
+ .img {
+   width: 100%;
+   margin-bottom: 10px;
+   break-inside: avoid;
+   border-radius: 8px;
+   display: block;
+ }
+
+
+
+.form {
+ position: fixed;
+  bottom: 0;
+  left: 0;
+
+ width:100%;
+ margin:10px;
+
+  background-color: #87CEEB;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+.custom-file {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  background-color: white;
+  color:#87CEEB;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.custom-file input[type="file"] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+}
+
+ .form button{
+    height:35px;
+           width:100px;
+           border-radius:20px;
+           border:none;
+           color:#87CEEB;
+           background-color:white;
+           margin-right:30px;
+ }
+
+ .form input{
+    background-color:#87CEEB;
+    display:flex;
+    align-items:center;
+ }
+
+
+
+ .img{
+ border-radius:7px;
+
+ }
+
+.img-box{
+position:relative;
+
+}
+
+.img-box .delete{
+position:absolute;
+top:10px;
+left:10px;
+display:none;
+}
+
+.img-box:hover  .delete{
+display:block;
+}
+.img-box:hover  .img{
+opacity:50%;
+}
+
+.delete{
+color:red;
+border-radius:4px;
+border:none;
+}
+
+
+.title{
+font-family: "Caveat", cursive;
+font-size:50px;
+margin-left:20px;
+}
+
+.hiMsg{
+font-family: "Caveat", cursive;
+}

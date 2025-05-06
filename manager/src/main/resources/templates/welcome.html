@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+
+    </style>
+    <link rel="stylesheet" th:href="@{/css/index.css}">
+<!--    <link rel="stylesheet" href="index.css">-->
+
+
+</head>
+<body>
+
+<div class="Container">
+    <div class="nav">
+        <h1 class="hiMsg" >Hi <span th:text="${username}">User</span>!</h1>
+        <div class="nav-items">
+            <a href="/logout"><button class="btn">Log-Out</button></a>
+<!--            <a th:href="@{/register}"><button>Register</button></a>-->
+
+        </div>
+    </div>
+    <div class="main">
+
+
+
+
+
+
+        <div class="boxes" >
+
+            <div class="img-box" th:each="file : ${list}" >
+                <img class="img" th:src="@{${file}}"  />
+
+                <form method="post" action="\deletePic">
+                    <input type="hidden" name="filename" th:value="${file}" />
+
+                    <button class="delete"><svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-trash"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 7l16 0" /><path d="M10 11l0 6" /><path d="M14 11l0 6" /><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12" /><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3" /></svg></button>
+                </form>
+            </div>
+
+        </div>
+
+
+
+        <form class="form" method="post" action="/upload" enctype="multipart/form-data">
+            <label class="custom-file">
+                Choose File
+                <input type="file" id="photo" accept="image/*" name="photo">
+            </label>
+            <button class="btn" type="submit">Upload</button>
+        </form>
+
+
+
+
+
+
+
+    </div>
+
+</div>
+
+
+
+
+</body>
+</html>
